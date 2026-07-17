@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="ProductManagementAPI.API/ProductManagementAPI.API.csproj" />
+  <Project Path="ProductManagementAPI.Application/ProductManagementAPI.Application.csproj" />
+  <Project Path="ProductManagementAPI.Domain/ProductManagementAPI.Domain.csproj" Id="9ccf328a-f402-4255-8c71-3fe17a294910" />
+  <Project Path="ProductManagementAPI.Infrastructure/ProductManagementAPI.Infrastructure.csproj" Id="acd347ab-ea87-4fec-98e6-15694810c8b9" />
+  <Project Path="ProductManagementAPI.Tests/ProductManagementAPI.Tests.csproj" Id="328649a3-f65c-4d42-929e-d4511e230e7f" />
+</Solution>

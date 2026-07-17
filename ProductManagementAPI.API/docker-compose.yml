@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  productmanagementapi:
+    build:
+      context: .
+      dockerfile: ProductManagementAPI.API/Dockerfile
+    ports:
+      - "5000:80"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
